@@ -9,7 +9,7 @@ sidebar:
 
   # Profile information
   name: Hung Tran
-  tagline: Senior Site Reliability Engineer
+  tagline: Senior Site Reliability Engineer | Database Reliability Engineer (DBRE)
   avatar: profile.jpg #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
@@ -35,6 +35,8 @@ sidebar:
     info:
     - item: Site Reliability Engineering
 
+    - item: Database Reliability & Performance
+
     - item: Cloud Infrastructure
 
     - item: DevOps & Automation
@@ -44,11 +46,14 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-    Experienced SRE, DevOps, and Cloud Solution Architect with 15+ years designing, building, and 
-    maintaining scalable, secure, and resilient systems across AWS, Azure, and GCP. Skilled in CI/CD, 
-    infrastructure as code, container orchestration, observability, and cloud-native architectures. 
-    Proven ability to solve complex technical challenges, lead engineering teams, and deliver highly 
-    available, maintainable, and deployable solutions across diverse technology stacks.
+    Senior Site Reliability Engineer (15+ years) who has served in both SRE and Database Reliability 
+    Engineer (DBRE) capacity. As a DBRE, operated production database systems at large scale across 
+    multiple engines — Microsoft SQL Server, MySQL, PostgreSQL, and Apache Cassandra — with high 
+    availability, failover, and backup/recovery. Focused on database reliability, performance and capacity, 
+    secure access and secrets management, and observability with SLOs and alerting. Treats infrastructure 
+    as software, with Terraform, GitOps, and CI/CD pipelines for reviewed, repeatable, automated change. 
+    Proven ability to own initiatives from design through rollout and operation, mentor engineers, and 
+    communicate trade-offs clearly to stakeholders.
 
 education:
   title: Education
@@ -61,20 +66,26 @@ education:
 experiences:
   title: Experience
   info:
-  - role: Senior Site Reliability Engineer
+  - role: Senior SRE/DBRE
     time: April 2020 - Present
     company: Axon, Ho Chi Minh City, Vietnam
     details: |
-      As a Senior Site Reliability Engineer, I'm working on solving hard problems in a large-scale environment:
-      
-        - **Scalability**: Managing 20+ petabytes of video information storage with automated performance monitoring and scaling solutions
-        - **Information Security**: Partnering with security teams to deliver high security standards, ensuring compliance with industry standards and government regulations globally
-        - **Maintainability**: Implementing strategies using modern technologies such as time-series databases, searchable log metrics, and cross-call tracing
+      Served in both Site Reliability Engineer (SRE) and Database Reliability Engineer (DBRE) capacity in a large-scale environment.
+
+      **Database Reliability Engineering (DBRE):** Operated production database systems at large scale across multiple engines and deployment models — Microsoft SQL Server (Azure SQL Database, self-hosted), MySQL (Amazon RDS for MySQL, self-hosted), PostgreSQL (Amazon RDS for PostgreSQL), and Apache Cassandra (NoSQL):
+
+        - **Availability, failover & recovery**: High-availability and failover operations for production database systems, backup and restore procedures to keep services available
+        - **Scale & capacity**: Automated performance monitoring, scaling, capacity planning, and right-sizing for large data volumes, including 20+ petabytes of video information storage
+        - **Reliability practice**: Monitoring, alerting, runbooks, SLOs and incident response for database and platform services; time-series databases, searchable log metrics, and cross-call tracing to make systems maintainable and observable
+        - **Secure access & private networking**: Cloud IAM with keyless workload identity — EKS IRSA / EKS Pod Identity, AKS Workload Identity — so services connect to databases without stored credentials; databases placed in private VPC subnets with private endpoints and no public exposure; partnering with security teams to deliver high security standards and compliance with global industry regulations
+
+      **Site Reliability Engineering (SRE):**
+
         - **Deployability**: Building zero-downtime continuous deployment platforms for complex environments across the globe
         - **Engagement**: Consulting with engineering teams to design flexible, resilient, and operationally efficient services
         - **Mentorship**: Mentoring team members to learn, grow, and maintain high standards
-      
-      **Technologies**: AWS, Azure, Kubernetes, Terraform, Ansible/Puppet, MSSQL/MySQL, Service Mesh, GitOps, DevSecOps
+
+      **Technologies**: AWS (Amazon RDS for PostgreSQL / MySQL), Azure (Azure SQL Database), Kubernetes, Terraform, Ansible/Puppet, Microsoft SQL Server (self-hosted), Apache Cassandra, Service Mesh, GitOps, DevSecOps
 
   - role: DevOps Engineer
     time: December 2018 - April 2020
@@ -143,132 +154,92 @@ certifications:
   title: Certifications
   list:
   - name: CKS - Certified Kubernetes Security Specialist
-    organization: The Linux Foundation
 
   - name: CKA - Certified Kubernetes Administrator
-    organization: The Linux Foundation
 
   - name: CKAD - Certified Kubernetes Application Developer
-    organization: The Linux Foundation
 
   - name: KCNA - Kubernetes and Cloud Native Associate
-    organization: The Linux Foundation
 
   - name: KCSA - Kubernetes and Cloud Native Security Associate
-    organization: The Linux Foundation
 
   - name: AWS Certified Solutions Architect – Associate
-    organization: Amazon Web Services
 
   - name: AWS Certified Developer – Associate
-    organization: Amazon Web Services
 
   - name: Microsoft Certified - Azure Solutions Architect Expert
-    organization: Microsoft
 
   - name: Microsoft Certified - DevOps Engineer Expert
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Network Engineer Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Security Engineer Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Administrator Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Identity and Access Administrator Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Data Fundamentals
-    organization: Microsoft
 
-  - name: Professional Cloud Architect Certification
-    organization: Google Cloud
+  - name: Google Cloud - Professional Cloud Architect Certification
 
-  - name: Professional Cloud Developer Certification
-    organization: Google Cloud
+  - name: Google Cloud - Professional Cloud Developer Certification
 
-  - name: Associate Cloud Engineer Certification
-    organization: Google Cloud
+  - name: Google Cloud - Associate Cloud Engineer Certification
 
   - name: HashiCorp Certified - Terraform Associate (002)
-    organization: HashiCorp
 
   - name: VMware Certified Professional 6 – Data Center Virtualization
-    organization: VMware
 
 oss:
   title: Technical Skills
   intro: >
-    Core technologies and tools used across cloud infrastructure, DevOps, Site Reliability Engineering, and DevSecOps.
+    Core technologies and tools used across database reliability and performance, cloud infrastructure, DevOps, Site Reliability Engineering, and DevSecOps.
   contributions:
-  - title: CI/CD
-    tagline: "GitHub Actions, Jenkins, TeamCity, AWS CodePipeline"
+  - title: Relational Databases
+    tagline: "Microsoft SQL Server (Azure SQL Database, self-hosted), MySQL (Amazon RDS for MySQL), PostgreSQL (Amazon RDS for PostgreSQL), Oracle DB - production operations: HA, failover, backup and restore, performance tuning, indexing, capacity planning and right-sizing"
 
-  - title: GitOps
-    tagline: "ArgoCD"
+  - title: NoSQL & Distributed Databases
+    tagline: "Apache Cassandra, MongoDB, AWS DocumentDB, DynamoDB, Redis, Memcached - replication, sharding and scale-out at large scale"
 
-  - title: Observability
-    tagline: "Datadog, Splunk, AWS CloudWatch, Prometheus, LGTM stack (Loki, Grafana, Tempo, Mimir)"
+  - title: Database Reliability & Performance
+    tagline: "High availability, failover, backup and recovery, performance monitoring, query analysis, capacity planning and right-sizing across RDBMS and NoSQL at large scale"
 
   - title: Container Orchestration
-    tagline: "Kubernetes, ECS, Docker Swarm"
-
-  - title: Infrastructure as Code
-    tagline: "Terraform, CloudFormation, Pulumi"
-
-  - title: Configuration Management
-    tagline: "Ansible, Puppet, Chef, SaltStack"
+    tagline: "Kubernetes (EKS, AKS), ECS, Docker Swarm"
 
   - title: Cloud Platforms
     tagline: "AWS, Azure, GCP"
 
-  - title: RDBMS
-    tagline: "MSSQL, PostgreSQL, MySQL"
+  - title: Infrastructure as Code
+    tagline: "Terraform, CloudFormation, Pulumi"
 
-  - title: NoSQL
-    tagline: "MongoDB, AWS DocumentDB, Cassandra, DynamoDB"
+  - title: CI/CD & GitOps
+    tagline: "GitHub Actions, Jenkins, TeamCity, AWS CodePipeline, ArgoCD"
 
-  - title: In-Memory DB
-    tagline: "Redis, Memcached"
+  - title: Observability & SRE
+    tagline: "Datadog, Splunk, AWS CloudWatch, Prometheus, LGTM stack (Loki, Grafana, Tempo, Mimir), SLOs, alerting, runbooks, on-call and capacity planning"
 
-  - title: Messaging
-    tagline: "Kafka, AWS SQS/SNS"
+  - title: IAM & Secrets
+    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions), Organizations SCPs, Entra ID with PIM just-in-time activation, least-privilege policies, keyless workload identity (EKS IRSA / EKS Pod Identity, AKS Workload Identity), HashiCorp Vault, AWS Secrets Manager, KMS, External Secrets Operator"
 
-  - title: API Gateway
-    tagline: "NGINX, Kong, Istio/Envoy"
+  - title: Configuration Management
+    tagline: "Ansible, Puppet, Chef, SaltStack"
 
   - title: Networking
     tagline: "VPC, Load Balancers, DNS, VPN, Service Mesh"
 
-  - title: Scripting
+  - title: Messaging & Gateways
+    tagline: "Kafka, AWS SQS/SNS, NGINX, Kong, Istio/Envoy"
+
+  - title: Scripting & Automation
     tagline: "Python, Bash, PowerShell"
 
   - title: Linux/Unix System Administration
     tagline: "RHEL/CentOS, Ubuntu, IBM AIX, HP-UX"
 
-  - title: Cloud Security (CSPM)
-    tagline: "AWS Security Hub, Inspector, Microsoft Defender for Cloud, CIS Benchmarks"
+  - title: DevSecOps & Pipeline Security
+    tagline: "SAST/SCA/DAST in CI/CD (SonarQube, Snyk, Dependabot, CodeQL), secret scanning (Gitleaks), SBOM (Syft), image signing (Cosign), Trivy, Checkov / tfsec, policy-as-code guardrails"
 
-  - title: Identity & Access Management
-    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions) with Organizations SCPs and break-glass access, Microsoft Entra ID with Management Groups and PIM just-in-time role activation, least-privilege IAM policies, keyless OIDC workload identity federation (GitHub Actions, EKS IRSA, AKS Workload Identity)"
-
-  - title: Application & Pipeline Security
-    tagline: "SAST/SCA/DAST in CI/CD (SonarQube, Snyk, Dependabot, CodeQL), secret scanning (Gitleaks), SBOM (Syft), image signing (Cosign)"
-
-  - title: Container & Kubernetes Security
-    tagline: "Trivy, Kyverno / OPA Gatekeeper, Pod Security Standards, Network Policies, RBAC hardening, Falco runtime monitoring"
-
-  - title: Secrets & Key Management
-    tagline: "HashiCorp Vault, AWS Secrets Manager, KMS, Azure Key Vault, External Secrets Operator, cert-manager"
-
-  - title: Infrastructure as Code Security
-    tagline: "Checkov, tfsec / Trivy config, policy-as-code guardrails, drift detection, secure Terraform module baselines"
-
-  - title: Network Security
-    tagline: "VPC segmentation, Security Groups/NACLs, AWS WAF, Shield, private endpoints, TLS/mTLS via service mesh"
-
-  - title: Detection & Observability
-    tagline: "CloudTrail, VPC Flow Logs, security alerting & incident response runbooks"
+  - title: Cloud & Kubernetes Security
+    tagline: "AWS Security Hub, Inspector, Microsoft Defender for Cloud, CIS Benchmarks, Kyverno / OPA Gatekeeper, Pod Security Standards, Network Policies, RBAC hardening, Falco, CloudTrail, WAF, TLS/mTLS via service mesh"
