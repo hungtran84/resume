@@ -197,73 +197,49 @@ oss:
     Core technologies and tools used across database reliability and performance, cloud infrastructure, DevOps, Site Reliability Engineering, and DevSecOps.
   contributions:
   - title: Relational Databases
-    tagline: "Microsoft SQL Server (Azure SQL Database, self-hosted), MySQL (Amazon RDS for MySQL), PostgreSQL (Amazon RDS for PostgreSQL), Oracle DB - production operations: HA, failover, backup and restore"
+    tagline: "Microsoft SQL Server (Azure SQL Database, self-hosted), MySQL (Amazon RDS for MySQL), PostgreSQL (Amazon RDS for PostgreSQL), Oracle DB - production operations: HA, failover, backup and restore, performance tuning, indexing, capacity planning and right-sizing"
 
   - title: NoSQL & Distributed Databases
-    tagline: "Apache Cassandra, MongoDB, AWS DocumentDB, DynamoDB"
-
-  - title: In-Memory DB
-    tagline: "Redis, Memcached"
+    tagline: "Apache Cassandra, MongoDB, AWS DocumentDB, DynamoDB, Redis, Memcached - replication, sharding and scale-out at large scale"
 
   - title: Database Reliability & Performance
-    tagline: "High availability, failover, backup and recovery, performance monitoring, capacity planning and right-sizing across RDBMS and NoSQL at large scale"
+    tagline: "High availability, failover, backup and recovery, performance monitoring, query analysis, capacity planning and right-sizing across RDBMS and NoSQL at large scale"
 
   - title: Container Orchestration
-    tagline: "Kubernetes, ECS, Docker Swarm"
-
-  - title: Identity & Access Management
-    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions) with Organizations SCPs and break-glass access, Microsoft Entra ID with Management Groups and PIM just-in-time role activation, least-privilege IAM policies, keyless OIDC workload identity federation (GitHub Actions, EKS IRSA, EKS Pod Identity, AKS Workload Identity)"
-
-  - title: Secrets & Key Management
-    tagline: "HashiCorp Vault, AWS Secrets Manager, KMS, Azure Key Vault, External Secrets Operator, cert-manager"
-
-  - title: Observability
-    tagline: "Datadog, Splunk, AWS CloudWatch, Prometheus, LGTM stack (Loki, Grafana, Tempo, Mimir), SLOs, alerting, and incident runbooks"
-
-  - title: Infrastructure as Code
-    tagline: "Terraform, CloudFormation, Pulumi"
-
-  - title: CI/CD
-    tagline: "GitHub Actions, Jenkins, TeamCity, AWS CodePipeline"
-
-  - title: GitOps
-    tagline: "ArgoCD"
-
-  - title: Configuration Management
-    tagline: "Ansible, Puppet, Chef, SaltStack"
+    tagline: "Kubernetes (EKS, AKS), ECS, Docker Swarm"
 
   - title: Cloud Platforms
     tagline: "AWS, Azure, GCP"
 
-  - title: Messaging
-    tagline: "Kafka, AWS SQS/SNS"
+  - title: Infrastructure as Code
+    tagline: "Terraform, CloudFormation, Pulumi"
 
-  - title: API Gateway
-    tagline: "NGINX, Kong, Istio/Envoy"
+  - title: CI/CD & GitOps
+    tagline: "GitHub Actions, Jenkins, TeamCity, AWS CodePipeline, ArgoCD"
+
+  - title: Observability & SRE
+    tagline: "Datadog, Splunk, AWS CloudWatch, Prometheus, LGTM stack (Loki, Grafana, Tempo, Mimir), SLOs, alerting, runbooks, on-call and capacity planning"
+
+  - title: IAM & Secrets
+    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions), Organizations SCPs, Entra ID with PIM just-in-time activation, least-privilege policies, keyless workload identity (EKS IRSA / EKS Pod Identity, AKS Workload Identity), HashiCorp Vault, AWS Secrets Manager, KMS, External Secrets Operator"
+
+  - title: Configuration Management
+    tagline: "Ansible, Puppet, Chef, SaltStack"
 
   - title: Networking
     tagline: "VPC, Load Balancers, DNS, VPN, Service Mesh"
 
-  - title: Scripting
+  - title: Messaging & Gateways
+    tagline: "Kafka, AWS SQS/SNS, NGINX, Kong, Istio/Envoy"
+
+  - title: Scripting & Automation
     tagline: "Python, Bash, PowerShell"
 
   - title: Linux/Unix System Administration
     tagline: "RHEL/CentOS, Ubuntu, IBM AIX, HP-UX"
 
-  - title: Cloud Security (CSPM)
-    tagline: "AWS Security Hub, Inspector, Microsoft Defender for Cloud, CIS Benchmarks"
+  - title: DevSecOps & Pipeline Security
+    tagline: "SAST/SCA/DAST in CI/CD (SonarQube, Snyk, Dependabot, CodeQL), secret scanning (Gitleaks), SBOM (Syft), image signing (Cosign), Trivy, Checkov / tfsec, policy-as-code guardrails"
 
-  - title: Application & Pipeline Security
-    tagline: "SAST/SCA/DAST in CI/CD (SonarQube, Snyk, Dependabot, CodeQL), secret scanning (Gitleaks), SBOM (Syft), image signing (Cosign)"
-
-  - title: Container & Kubernetes Security
-    tagline: "Trivy, Kyverno / OPA Gatekeeper, Pod Security Standards, Network Policies, RBAC hardening, Falco runtime monitoring"
-
-  - title: Infrastructure as Code Security
-    tagline: "Checkov, tfsec / Trivy config, policy-as-code guardrails, drift detection, secure Terraform module baselines"
-
-  - title: Network Security
-    tagline: "VPC segmentation, Security Groups/NACLs, AWS WAF, Shield, private endpoints, TLS/mTLS via service mesh"
-
-  - title: Detection & Observability
-    tagline: "CloudTrail, VPC Flow Logs, security alerting & incident response runbooks"
+  - title: Cloud & Kubernetes Security
+    tagline: "AWS Security Hub, Inspector, Microsoft Defender for Cloud, CIS Benchmarks, Kyverno / OPA Gatekeeper, Pod Security Standards, Network Policies, RBAC hardening, Falco, CloudTrail, WAF, TLS/mTLS via service mesh"
