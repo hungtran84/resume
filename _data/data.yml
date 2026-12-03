@@ -76,55 +76,6 @@ experiences:
       
       **Technologies**: AWS, Azure, Kubernetes, Terraform, Ansible/Puppet, MSSQL/MySQL, Service Mesh, GitOps, DevSecOps
 
-  - role: DevOps/Cloud Solution Architect (Freelancer)
-    time: September 2023 - Present
-    details: |
-      Designed and implemented complete cloud infrastructure for a mobile application backend built with Spring Boot microservices on AWS EKS.
-      
-      **Infrastructure Architecture:**
-        - Designed cloud infrastructure for Spring Boot microservices running on EKS
-        - Implemented Kafka for real-time chat messaging system
-        - Configured RDS PostgreSQL for main application database
-        - Set up AWS ElastiCache for high-performance caching layer
-        - Deployed AWS DocumentDB for chat data storage
-      
-      **Infrastructure as Code & Automation:**
-        - Managed all infrastructure using Terraform with modular design
-        - Implemented GitOps workflow with automatic Terraform apply on push events via GitHub Actions
-        - Designed multi-environment infrastructure (dev, staging, production)
-      
-      **Backend CI/CD Pipeline:**
-        - Built GitHub Actions pipeline for backend application CI/CD
-        - Automated build, test, and Docker image publishing workflow
-        - Implemented multi-platform Docker builds (AMD64 and ARM64) for cost optimization
-        - Automated ECR image publishing and versioning
-      
-      **GitOps & Application Deployment:**
-        - Deployed ArgoCD as GitOps operator for Kubernetes application management
-        - Managed application manifests including Deployments, Pods, ConfigMaps
-        - Integrated External Secrets Operator for secure secrets synchronization
-        - Implemented automated application deployment and rollback strategies
-      
-      **Mobile Application CI/CD:**
-        - Built GitHub Actions pipeline for mobile app (Android/iOS)
-        - Automated build, test, and package generation for both platforms
-        - Integrated AWS Device Farm for automated E2E testing with Appium Framework
-        - Automated deployment to TestFlight for iOS beta distribution
-      
-      **Technologies**: AWS EKS, Terraform, GitHub Actions, ArgoCD, Kafka, RDS PostgreSQL, ElastiCache, DocumentDB, External Secrets, SpringBoot, Docker, AWS Device Farm, Appium, TestFlight
-
-  - role: Senior System Administrator (Part-time)
-    time: March 2017 - June 2023
-    company: International Lottery & Totalizator Systems, Inc, Vietnam
-    details: |
-      Provided senior-level system administration services for lottery and totalizator systems.
-      
-        - Managed cloud infrastructure and networking systems
-        - Ensured high availability and reliability of critical systems
-        - Implemented automation and monitoring solutions
-      
-      **Technologies**: Linux, Bash, Cloud Infrastructure, Networking
-
   - role: DevOps Engineer
     time: December 2018 - April 2020
     company: Wizeline, Ho Chi Minh City, Vietnam
@@ -212,9 +163,6 @@ certifications:
   - name: AWS Certified Developer – Associate
     organization: Amazon Web Services
 
-  - name: AWS Knowledge - Amazon EKS Training Badge
-    organization: Amazon Web Services
-
   - name: Microsoft Certified - Azure Solutions Architect Expert
     organization: Microsoft
 
@@ -251,25 +199,10 @@ certifications:
   - name: VMware Certified Professional 6 – Data Center Virtualization
     organization: VMware
 
-  - name: Kong Gateway Operations
-    organization: Kong
-
-  - name: Kong Gateway Foundations
-    organization: Kong
-
-  - name: Fundamentals for Envoy by Solo.io
-    organization: Solo.io
-
-  - name: Fundamentals for Istio by Solo.io
-    organization: Solo.io
-
-  - name: GitOps Fundamentals
-    organization: Codefresh
-
 oss:
   title: Technical Skills
   intro: >
-    Core technologies and tools used across cloud infrastructure, DevOps, and Site Reliability Engineering.
+    Core technologies and tools used across cloud infrastructure, DevOps, Site Reliability Engineering, and DevSecOps.
   contributions:
   - title: CI/CD
     tagline: "GitHub Actions, Jenkins, TeamCity, AWS CodePipeline"
@@ -278,7 +211,7 @@ oss:
     tagline: "ArgoCD"
 
   - title: Observability
-    tagline: "Datadog, AWS CloudWatch, Grafana, Prometheus, Loki"
+    tagline: "Datadog, Splunk, AWS CloudWatch, Prometheus, LGTM stack (Loki, Grafana, Tempo, Mimir)"
 
   - title: Container Orchestration
     tagline: "Kubernetes, ECS, Docker Swarm"
@@ -316,3 +249,26 @@ oss:
   - title: Linux/Unix System Administration
     tagline: "RHEL/CentOS, Ubuntu, IBM AIX, HP-UX"
 
+  - title: Cloud Security (CSPM)
+    tagline: "AWS Security Hub, Inspector, Microsoft Defender for Cloud, CIS Benchmarks"
+
+  - title: Identity & Access Management
+    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions) with Organizations SCPs and break-glass access, Microsoft Entra ID with Management Groups and PIM just-in-time role activation, least-privilege IAM policies, keyless OIDC workload identity federation (GitHub Actions, EKS IRSA, AKS Workload Identity)"
+
+  - title: Application & Pipeline Security
+    tagline: "SAST/SCA/DAST in CI/CD (SonarQube, Snyk, Dependabot, CodeQL), secret scanning (Gitleaks), SBOM (Syft), image signing (Cosign)"
+
+  - title: Container & Kubernetes Security
+    tagline: "Trivy, Kyverno / OPA Gatekeeper, Pod Security Standards, Network Policies, RBAC hardening, Falco runtime monitoring"
+
+  - title: Secrets & Key Management
+    tagline: "HashiCorp Vault, AWS Secrets Manager, KMS, Azure Key Vault, External Secrets Operator, cert-manager"
+
+  - title: Infrastructure as Code Security
+    tagline: "Checkov, tfsec / Trivy config, policy-as-code guardrails, drift detection, secure Terraform module baselines"
+
+  - title: Network Security
+    tagline: "VPC segmentation, Security Groups/NACLs, AWS WAF, Shield, private endpoints, TLS/mTLS via service mesh"
+
+  - title: Detection & Observability
+    tagline: "CloudTrail, VPC Flow Logs, security alerting & incident response runbooks"
