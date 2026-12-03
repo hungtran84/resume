@@ -20,11 +20,14 @@
       </div>
       <!--//upper-row-->
 
+      {% if certifications.organization or certifications.credentialurl %}
       <div class="second-upper-row">
+        {% if certifications.organization %}
         <div class="cert-org">
           {{ certifications.organization }} {% if certifications.credentialid %}
           ({{ certifications.credentialid }}) {% endif %}
         </div>
+        {% endif %}
         {% if certifications.credentialurl %}
         <div class="cert-url">
           <a
@@ -36,6 +39,7 @@
         </div>
         {% endif %}
       </div>
+      {% endif %}
     </div>
     <!--//meta-->
 

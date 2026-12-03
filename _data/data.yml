@@ -154,61 +154,42 @@ certifications:
   title: Certifications
   list:
   - name: CKS - Certified Kubernetes Security Specialist
-    organization: The Linux Foundation
 
   - name: CKA - Certified Kubernetes Administrator
-    organization: The Linux Foundation
 
   - name: CKAD - Certified Kubernetes Application Developer
-    organization: The Linux Foundation
 
   - name: KCNA - Kubernetes and Cloud Native Associate
-    organization: The Linux Foundation
 
   - name: KCSA - Kubernetes and Cloud Native Security Associate
-    organization: The Linux Foundation
 
   - name: AWS Certified Solutions Architect – Associate
-    organization: Amazon Web Services
 
   - name: AWS Certified Developer – Associate
-    organization: Amazon Web Services
 
   - name: Microsoft Certified - Azure Solutions Architect Expert
-    organization: Microsoft
 
   - name: Microsoft Certified - DevOps Engineer Expert
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Network Engineer Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Security Engineer Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Administrator Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Identity and Access Administrator Associate
-    organization: Microsoft
 
   - name: Microsoft Certified - Azure Data Fundamentals
-    organization: Microsoft
 
   - name: Professional Cloud Architect Certification
-    organization: Google Cloud
 
   - name: Professional Cloud Developer Certification
-    organization: Google Cloud
 
   - name: Associate Cloud Engineer Certification
-    organization: Google Cloud
 
   - name: HashiCorp Certified - Terraform Associate (002)
-    organization: HashiCorp
 
   - name: VMware Certified Professional 6 – Data Center Virtualization
-    organization: VMware
 
 oss:
   title: Technical Skills
