@@ -77,7 +77,7 @@ experiences:
         - **Availability, failover & recovery**: High-availability and failover operations for production database systems, backup and restore procedures to keep services available
         - **Scale & capacity**: Automated performance monitoring, scaling, capacity planning, and right-sizing for large data volumes, including 20+ petabytes of video information storage
         - **Reliability practice**: Monitoring, alerting, runbooks, SLOs and incident response for database and platform services; time-series databases, searchable log metrics, and cross-call tracing to make systems maintainable and observable
-        - **Secure access**: Partnering with security teams to deliver high security standards, ensuring compliance with global industry standards and government regulations
+        - **Secure access & private networking**: Cloud IAM with keyless workload identity — EKS IRSA / EKS Pod Identity, AKS Workload Identity — so services connect to databases without stored credentials; databases placed in private VPC subnets with private endpoints and no public exposure; partnering with security teams to deliver high security standards and compliance with global industry regulations
 
       **Site Reliability Engineering (SRE):**
 
@@ -231,7 +231,7 @@ oss:
     tagline: "Kubernetes, ECS, Docker Swarm"
 
   - title: Identity & Access Management
-    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions) with Organizations SCPs and break-glass access, Microsoft Entra ID with Management Groups and PIM just-in-time role activation, least-privilege IAM policies, keyless OIDC workload identity federation (GitHub Actions, EKS IRSA, AKS Workload Identity)"
+    tagline: "AWS IAM Identity Center (persona-based RBAC, short-lived sessions) with Organizations SCPs and break-glass access, Microsoft Entra ID with Management Groups and PIM just-in-time role activation, least-privilege IAM policies, keyless OIDC workload identity federation (GitHub Actions, EKS IRSA, EKS Pod Identity, AKS Workload Identity)"
 
   - title: Secrets & Key Management
     tagline: "HashiCorp Vault, AWS Secrets Manager, KMS, Azure Key Vault, External Secrets Operator, cert-manager"
