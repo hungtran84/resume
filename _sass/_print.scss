@@ -1,31 +1,53 @@
 @media print {
   @page {
     size: A4;
+    margin: 10mm;
   }
   body {
     font-size: 9pt;
     background-color: white;
     padding: 0;
   }
+  // Without this the sidebar colour and bars are dropped unless the user ticks
+  // "Background graphics" in the print dialog.
+  html,
+  body,
+  .wrapper,
+  .wrapper * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
   .wrapper {
     max-width: 100%;
+    box-shadow: none;
   }
 
   //   img.avatar {
   //     filter: grayscale(1);
   //     -webkit-filter: greyscale(1);
   //   }
+  .main-wrapper {
+    padding: 20px 40px 0;
+  }
+  // Tighter vertical rhythm than the screen layout so the CV does not spill a
+  // single entry onto an extra page.
+  .main-wrapper .section {
+    margin-bottom: 36px;
+  }
+  .main-wrapper .cert-org {
+    margin-bottom: 4px;
+  }
+  // .upper-row has overflow:hidden, so vertical padding here would make the
+  // date taller than its row and clip it in half.
   .main-wrapper .time {
-    padding: 10px 30px 10px 10px;
+    padding: 0 0 0 10px;
     //  float: right;
     //  color: black !important;
-    -webkit-print-color-adjust: exact;
   }
   .sidebar-wrapper {
     position: static;
     //  float: right;
     //  width: 40%;
-    -webkit-print-color-adjust: exact;
   }
 
   .remove-container.container-block {
@@ -36,14 +58,23 @@
     display: none;
   }
 
+  // Keep blocks whole instead of splitting a job, bullet or heading across
+  // two pages.
   .skillset,
-  .container-block {
+  .container-block,
+  .item,
+  li,
+  p {
     break-inside: avoid;
+  }
+  .section-title,
+  .job-title,
+  .cert-title {
+    break-after: avoid;
   }
 
   .skillset .level-bar-inner {
     background-color: $theme-color !important;
-    -webkit-print-color-adjust: exact;
   }
 
    .fa-inverse,
@@ -52,8 +83,7 @@
      color: #ffffff !important;
    }
 
-    /* Hide buttons when printing */
-    .print-button,
+    /* Hide the print button when printing */
     .pdf-button,
     .d-print-none {
         display: none !important;

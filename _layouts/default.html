@@ -9,10 +9,6 @@
 {% include head.html %}
 
 <body>
-  <button onclick="print()" class="print-button d-print-none">
-    <i class="fas fa-file-pdf"></i>Print
-  </button>
-
   <button onclick="generatePDF()" class="pdf-button d-print-none" id="pdfButton">
     <i class="fas fa-file-pdf"></i>PDF
   </button>
@@ -28,7 +24,7 @@
   {% include footer.html %}
 
   {% include scripts.html %}
-  <script src="{{ site.baseurl }}/assets/js/pdf-generator.js"></script>
+  <script src="{{ site.baseurl }}/assets/js/pdf-generator.js?v={{ site.time | date: '%s' }}"></script>
 </body>
 
 </html>
